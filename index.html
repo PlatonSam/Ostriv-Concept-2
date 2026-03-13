@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OSTRIV | Concept Store</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">OSTRIV</a>
+        <nav>
+            <a href="#about">О нас</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#video">Видео</a>
+        </nav>
+    </header>
+
+    <div class="hero" id="about">
+        <h1>Concept Store</h1>
+        <p>Уникальное пространство в Киеве, где встречаются лучшие мировые heritage-бренды, современная уличная мода и бескомпромиссное качество.</p>
+        <button class="btn" onclick="document.getElementById('gallery').scrollIntoView()">Смотреть коллекции</button>
+    </div>
+
+    <section id="gallery">
+        <h2 class="section-title">Наше пространство</h2>
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="img/image1.jpg" alt="Интерьер">
+                    <div class="slide-content">
+                        <h3>Heritage & Style</h3>
+                        <p>Уникальное пространство в сердце Киева</p>
+                        <a href="https://ostriv.ua" target="_blank" class="slide-btn">Перейти в магазин</a>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <img src="img/image2.jpg" alt="Коллекция">
+                    <div class="slide-content">
+                        <h3>New Collection</h3>
+                        <p>Мировые бренды с вековой историей</p>
+                        <a href="https://ostriv.ua" target="_blank" class="slide-btn">Перейти в магазин</a>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <img src="img/image3.jpg" alt="Детали">
+                    <div class="slide-content">
+                        <h3>Quality Matters</h3>
+                        <p>Бескомпромиссное внимание к каждой детали</p>
+                        <a href="https://ostriv.ua" target="_blank" class="slide-btn">Перейти в магазин</a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-button-next" style="color: var(--accent-color);"></div>
+            <div class="swiper-button-prev" style="color: var(--accent-color);"></div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+    <section class="style-quote reveal">
+    <div class="quote-container">
+        <span class="quote-accent">Est. 2011</span>
+        <h2>Философия вне времени</h2>
+        <p class="main-text">
+            Мода мимолетна, но стиль — это то, что остается с вами навсегда. В OSTRIV мы верим, что одежда должна рассказывать историю, а не просто следовать трендам. Мы выбираем бренды, которые разделяют ценности качества, долговечности и аутентичности.
+        </p>
+        <div class="quote-footer">
+            <div class="line"></div>
+            <p class="sub-text">Ваш гардероб — это ваше наследие.</p>
+            <div class="line"></div>
+        </div>
+    </div>
+</section>
+
+    <section id="video">
+        <h2 class="section-title">Атмосфера OSTRIV</h2>
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2541.3619861593625!2d30.59475347695043!3d50.43435778852184!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4cf882edc49ff%3A0x53b28c86a7b5012a!2z0YPQuy4g0K3QvdGC0YPQt9C40LDRgdGC0L7QsiwgNSwg0JrQuNC10LIsINCj0LrRgNCw0LjQvdCwLCAwMjAwMA!5e0!3m2!1sru!2sus!4v1773430999617!5m2!1sru!2sus"  
+                width="100%" 
+                height="500" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <footer class="reveal">
+        <p>&copy; 2026 OSTRIV Concept Store. Все права защищены.</p>
+        <div class="footer-socials">
+            <a href="https://www.instagram.com/ostriv_ua/" target="_blank" class="social-icon">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/ostriv.ua/" target="_blank" class="social-icon">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+        </div>
+        <div class="footer-address">
+            <p><i class="fas fa-map-marker-alt"></i> Киев, ул. Энтузиастов, 5 (основной магазин)</p>
+            <p><i class="far fa-clock"></i> Пн-Вс: 11:00 — 20:00</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    
+    <script src="script.js"></script>
+    <footer class="main-footer reveal">
+    <div class="footer-container">
+        <div class="footer-info">
+            <h4>OSTRIV</h4>
+            <p>Концепт-стор брендов с историей.</p>
+        </div>
+        
+        <div class="footer-link-box">
+            <a href="https://ostriv.ua" target="_blank" class="footer-main-link">
+                Посетить официальный сайт
+                <span class="arrow">→</span>
+            </a>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Все права защищены</p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
