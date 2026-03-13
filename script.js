@@ -40,3 +40,22 @@ const observer = new IntersectionObserver((entries) => {
 
 // Находим все элементы с классом reveal и запускаем слежку за ними
 document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+document.getElementById('contact-form').addEventListener('submit', function(e) {
+    e.preventDefault(); // Чтобы страница не перезагружалась
+    
+    const status = document.getElementById('form-status');
+    const btn = e.target.querySelector('.submit-btn');
+    
+    // Имитация отправки
+    btn.textContent = 'Отправка...';
+    btn.disabled = true;
+
+    setTimeout(() => {
+        status.textContent = 'Благодарим! Мы свяжемся с вами в ближайшее время.';
+        status.style.color = '#C5A059'; // Наше золото
+        e.target.reset();
+        btn.textContent = 'Стать частью OSTRIV';
+        btn.disabled = false;
+    }, 1500);
+});

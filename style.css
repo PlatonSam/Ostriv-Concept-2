@@ -481,3 +481,74 @@ h1, h2, h3, .section-title {
 .map-container.reveal {
     transition-delay: 0.2s;
 }
+
+.feedback-section {
+    padding: 100px 20px;
+    background-color: var(--primary-color); /* Темный фон для контраста */
+    color: white;
+}
+
+.feedback-container {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.feedback-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: var(--accent-color);
+}
+
+.feedback-text p {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    margin-bottom: 40px;
+    opacity: 0.8;
+}
+
+.feedback-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.feedback-form input {
+    padding: 15px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 0; /* Острые углы выглядят строже */
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.feedback-form input:focus {
+    border-color: var(--accent-color);
+}
+
+.submit-btn {
+    padding: 18px;
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.submit-btn:hover {
+    background-color: #a88746;
+    transform: translateY(-2px);
+}
+
+.form-status {
+    margin-top: 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+}
